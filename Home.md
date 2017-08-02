@@ -13,7 +13,7 @@ Download the project and open it in your IDE. I recommend visual studio Communit
 https://www.visualstudio.com/downloads/
 
 3)
-In the file "MyBot.cs" where it says string botToken = "[Your Token Here]"; replace everything in the "" with your token. 
+In the file "Program.cs" where it says string botToken = "[Your Token Here]"; replace everything in the "" with your token. 
 So if your token was "abc123def456hij789k0" the line should read: string botToken = "abc123def456hij789k0";
 
 4)
@@ -24,8 +24,7 @@ https://discordapp.com/developers/docs/topics/oauth2#bots
 Run the program by pressing F5
 
 6)
-You should see "Connected" appear on the console window if you've done it all correctly.
-It will also list the discord servers it can connect to 
+Wait until you see "Ready" 
 
 7)
 Read the readme for the command to roll the dice. Don't forget to use the pipe (|) key as a prefix
