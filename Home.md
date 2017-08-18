@@ -27,4 +27,7 @@ Run the program by pressing F5
 Wait until you see "Ready" 
 
 7)
+Type "|Ping" to test the bot. It should reply back "Pong"
+
+8)
 Read the readme for the command to roll the dice. Don't forget to use the pipe (|) key as a prefix
