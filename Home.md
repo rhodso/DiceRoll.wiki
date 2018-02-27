@@ -13,8 +13,8 @@ Download the project and open it in your IDE. I recommend visual studio Communit
 https://www.visualstudio.com/downloads/
 
 3)
-In the file "Program.cs" where it says string botToken = "[Your Token Here]"; replace everything in the "" with your token. 
-So if your token was "abc123def456hij789k0" the line should read: string botToken = "abc123def456hij789k0";
+In the file "Token.txt" past the token you got for your bot
+So if your token was "abc123def456hij789k0" the file should read "abc123def456hij789k0" and NOTHING ELSE
 
 4)
 Add the bot to your discord server. Use the link below for help (Find the "Adding Bots to Guilds" section)
