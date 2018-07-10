@@ -13,8 +13,9 @@ Download the project and open it in your IDE. I recommend visual studio Communit
 https://www.visualstudio.com/downloads/
 
 3)
-In the file "Token.txt" past the token you got for your bot
+Create the file "token.txt" paste the token you got for your bot
 So if your token was "abc123def456hij789k0" the file should read "abc123def456hij789k0" and NOTHING ELSE
+**For reasons beyond my understanding, it doesn't like txt files created on Linux (and maybe mac, not tested)**
 
 4)
 Add the bot to your discord server. Use the link below for help (Find the "Adding Bots to Guilds" section)
@@ -31,3 +32,5 @@ Type "|Ping" to test the bot. It should reply back "Pong"
 
 8)
 Read the readme for the command to roll the dice. Don't forget to use the pipe (|) key as a prefix
+
+If you get stuck, feel free to email me!
